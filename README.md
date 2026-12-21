@@ -22,11 +22,12 @@ This project is intended as a **world-building showcase** and **visual narrative
 
 ## ✨ Features
 
-- Fully static: open `index.html` and it runs. No database, no build step, no network requests
+- Fully static: open `index.html` and it runs. No database, no build step, no outside requests
 - A pinion that rolls along the navigation rack as the page scrolls
 - Moving diagrams: Titan-X drawn to scale with adjustable wind, a flight profile, a meshing gear train, a crystal lattice that is melted, assembled and lit as you scroll the Foundry
 - SERAPHIM-01 can be pushed. It does not fall
 - Layouts for phone, tablet and desktop, with a working mobile menu
+- Installs as an app on phone and desktop, and works offline once opened. The installed app opens through a pair of toothed doors; a browser tab goes straight to the page
 - Respects the reduced motion setting
 
 ---
@@ -68,6 +69,10 @@ HTML, CSS and plain JavaScript. No frameworks. Fonts (Cinzel, Cormorant Garamond
 index.html            content and diagrams
 ironscripture.css     look and layout
 ironscripture.js      everything that moves
+app.js                offline setup, and the opening doors of the installed app
+sw.js                 keeps the offline copy; list new artwork in it
+manifest.webmanifest  name, icon and colors of the installed app
+assets/icons/
 assets/images/        artwork the page uses (WebP)
 assets/originals/     untouched source artwork, not loaded by the page
 assets/fonts/

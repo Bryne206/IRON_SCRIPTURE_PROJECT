@@ -108,7 +108,7 @@
     const watcher = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)));
     sections.forEach(s => watcher.observe(s));
     const drawer = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); drawer.unobserve(e.target); } }), { threshold: .3 });
-    document.querySelectorAll('.draw').forEach(s => drawer.observe(s));
+    const beginDrawing = () => document.querySelectorAll('.draw').forEach(s => drawer.observe(s));
 
     /* ---------- SERAPHIM-01: a spring that never quite settles ---------- */
     const witness = $('witness'), leanEl = $('lean'), degrees = $('degrees');
@@ -127,7 +127,7 @@
     /* ---------- The loop ---------- */
     const wind = $('wind-speed'), flight = $('flight'), flightLength = flight.getTotalLength();
     const core = $('warden-core'), hull = $('warden-hull');
-    let y = scrollY, gust = wind.value / 100, angle = 14, drift = 0, last = 0, dirty = true, start = performance.now();
+    let y = scrollY, gust = wind.value / 100, angle = 14, drift = 0, last = 0, dirty = true, start = Infinity;
 
     function onScroll() {
         // The pinion rolls without slipping: distance travelled / radius = angle turned
@@ -205,4 +205,9 @@
     addEventListener('resize', measure); still.addEventListener('change', measure);
     document.fonts?.ready.then(measure);
     measure(); requestAnimationFrame(frame);
+
+    // In the installed app the first drawing waits until the doors part (app.js sends this)
+    const begin = () => { start = performance.now(); beginDrawing(); };
+    if (document.documentElement.classList.contains('opening')) addEventListener('doors-part', begin, { once: true });
+    else begin();
 })();
