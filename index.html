@@ -6,10 +6,24 @@
     <title>IronHorn Scripture</title>
     <meta name="claude:search" content="A visual archive of fictional machines on parchment and soot: engraved artwork, moving diagrams, and short lore about mechs, turbines, foundries, relics and factions. The reader scrolls through seven sections while a small gear rolls along the navigation.">
     <meta name="description" content="An illustrated archive of the machines, relics and factions of the Iron Wastes.">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
     <link rel="stylesheet" href="ironscripture.css">
-    <script>document.documentElement.classList.add('js')</script>
+    <script>
+        document.documentElement.classList.add('js');
+        // Opened from the home screen or dock rather than in a browser tab: raise the doors before first paint
+        if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) document.documentElement.classList.add('opening');
+    </script>
 </head>
 <body>
+<!-- Installed app only: two toothed doors and the pinion that drives them apart -->
+<div class="doors" id="doors" role="status" aria-label="Opening the archive">
+    <div class="slot"></div>
+    <svg class="driver" viewBox="-24 -24 48 48" aria-hidden="true"><path data-gear="18,18" fill-rule="evenodd"/></svg>
+    <div class="door upper"><p>IronHorn</p><svg aria-hidden="true"><path/></svg></div>
+    <div class="door lower"><p>Scripture</p><svg aria-hidden="true"><path/></svg></div>
+</div>
 <a class="skip" href="#wind-turbine">Skip to the archive</a>
 
 <header class="bar" id="bar">
@@ -285,5 +299,6 @@
     <a href="#hero">Return to the Sky Warden</a>
 </footer>
 <script src="ironscripture.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

@@ -1,0 +1,16 @@
+{
+    "name": "IronHorn Scripture",
+    "short_name": "IronHorn",
+    "description": "An illustrated archive of the machines, relics and factions of the Iron Wastes.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#181818",
+    "theme_color": "#d8cbab",
+    "lang": "en",
+    "icons": [
+        { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}

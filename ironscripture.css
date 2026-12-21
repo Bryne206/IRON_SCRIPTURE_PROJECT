@@ -73,6 +73,26 @@ svg text { font-family: var(--note); font-size: 15px; fill: currentColor; }
 .callouts circle { fill: var(--oxide); stroke: var(--parchment); stroke-width: 1.5; }
 .callouts text { font-size: 18px; }
 
+/* ---------- Doors: shown only while the installed app opens ----------
+   --m is the gear module. Pitch radius is 9m and the teeth are 2m deep, as in gearPath(). */
+.doors { display: none; --m: clamp(5px, 1.15vmin, 10px); --gap: calc(var(--m) * 10.1); }
+.opening .doors { display: block; position: fixed; inset: 0; z-index: 40; overflow: hidden; color: var(--ink); animation: give-way 0s 12s forwards; }
+.opening .pinion { visibility: hidden; }
+/* If the script never runs, the doors still get out of the way */
+@keyframes give-way { to { visibility: hidden; } }
+.slot { position: absolute; inset: calc(50% - var(--gap) - 1px) 0; background: var(--parchment); }
+/* Each door carries spare length on the side it leaves by, so sliding it into line never shows a gap */
+.door { --spare: 60vmax; position: absolute; background: var(--soot); color: var(--bone); will-change: transform; }
+.door.upper { left: calc(-1 * var(--spare)); right: 0; top: 0; bottom: calc(50% + var(--gap)); }
+.door.lower { left: 0; right: calc(-1 * var(--spare)); bottom: 0; top: calc(50% + var(--gap)); }
+.door p { position: absolute; width: 100vw; max-width: none; text-align: center; font: 600 clamp(3rem, 13vw, 11rem)/1 var(--display); white-space: nowrap; }
+.upper p { right: 0; bottom: .3em; }
+.lower p { left: 0; top: .38em; }
+.door svg { position: absolute; left: 0; width: 100%; max-width: none; height: calc(var(--m) * 2); fill: var(--soot); overflow: visible; }
+.upper svg { top: calc(100% - .5px); }
+.lower svg { bottom: calc(100% - .5px); }
+.driver { position: absolute; left: calc(50% - var(--m) * 12); top: calc(50% - var(--m) * 12); width: calc(var(--m) * 24); height: calc(var(--m) * 24); fill: currentColor; overflow: visible; will-change: transform; transition: color .5s; }
+
 /* ---------- Titan-X ---------- */
 .titan { padding: 7rem var(--gutter) 7rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(2rem, 6vw, 6rem); max-width: 100rem; margin: auto; }
 .titan-text { grid-column: 1; }
