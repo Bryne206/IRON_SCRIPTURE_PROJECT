@@ -2,7 +2,7 @@
 
 **IronHorn Scripture** is a lore-driven, atmospheric static website presenting a fictional industrial–mythic universe of machines, doctrines, factions, and forbidden technology.
 
-Built with **HTML and CSS**, the site emphasizes storytelling, typography, and visual immersion rather than functionality or commerce.
+Built with **HTML, CSS and plain JavaScript**, the site emphasizes storytelling, typography, and visual immersion rather than functionality or commerce.
 
 ---
 
@@ -22,19 +22,12 @@ This project is intended as a **world-building showcase** and **visual narrative
 
 ## ✨ Features
 
-- Fully static website (HTML + CSS)
-- Smooth scrolling navigation
-- Custom typography using Google Fonts
-- Animated hero visuals
-- Multi-section lore presentation:
-  - Archive
-  - Dossiers
-  - Foundry
-  - Scripture
-  - Relics
-  - Factions
-- Responsive layout with mobile adjustments
-- No JavaScript required
+- Fully static: open `index.html` and it runs. No database, no build step, no network requests
+- A pinion that rolls along the navigation rack as the page scrolls
+- Moving diagrams: Titan-X drawn to scale with adjustable wind, a flight profile, a meshing gear train, a crystal lattice that is melted, assembled and lit as you scroll the Foundry
+- SERAPHIM-01 can be pushed. It does not fall
+- Layouts for phone, tablet and desktop, with a working mobile menu
+- Respects the reduced motion setting
 
 ---
 
@@ -65,52 +58,38 @@ Power blocs defining the political and mechanical landscape of the world.
 
 ## 🧱 Tech Stack
 
-- HTML5
-- CSS3
-- Google Fonts:
-  - Cinzel
-  - Cormorant Garamond
-  - IBM Plex Mono
-- Font Awesome Icons
-
-No frameworks. No build tools. No dependencies.
+HTML, CSS and plain JavaScript. No frameworks. Fonts (Cinzel, Cormorant Garamond, IBM Plex Mono) are served from `assets/fonts`, under the SIL Open Font License.
 
 ---
 
 ## 📂 Project Structure
 
-├── index.html
-├── ironscripture.css
-├── assets/
-│ └── images/
-├── README.md
-
+```
+index.html            content and diagrams
+ironscripture.css     look and layout
+ironscripture.js      everything that moves
+assets/images/        artwork the page uses (WebP)
+assets/originals/     untouched source artwork, not loaded by the page
+assets/fonts/
+```
 
 ---
 
 ## 🚀 Getting Started
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/ironhorn-scripture.git
+```bash
+git clone https://github.com/Bryne206/IRON_SCRIPTURE_PROJECT.git
+```
 
+Then open `index.html` in a browser.
 
-##⚠️ Limitations
+## 🎨 Customization
 
--No interactivity beyond navigation
-- No backend or dynamic data
-- Designed primarily for narrative and presentation, not functionality
-  
+- Change lore text in `index.html`
+- Change colors and fonts in the `:root` block at the top of `ironscripture.css`
+- Replace artwork in `assets/images`
 
-##🎨 Customization
+## 🛠 Acknowledgements
 
-- Modify lore text directly in index.html
-- Adjust colors, fonts, and animations in ironscripture.css
-- Replace images to expand the universe
-- Add new sections following existing structural patterns
-
-##🛠 Acknowledgements
-
-- Google Fonts for typography
-- Font Awesome for icons
-- Industrial sci-fi and mythic storytelling inspirations
+- The HELION plate is adapted from a cutaway of the Bristol Hercules drawn by J. H. Clark for *The Aeroplane*
+- The Gravewalker Rig is a collage of the site's other machines

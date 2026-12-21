@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IronHorn Scripture</title>
+    <meta name="claude:search" content="A visual archive of fictional machines on parchment and soot: engraved artwork, moving diagrams, and short lore about mechs, turbines, foundries, relics and factions. The reader scrolls through seven sections while a small gear rolls along the navigation.">
+    <meta name="description" content="An illustrated archive of the machines, relics and factions of the Iron Wastes.">
+    <link rel="stylesheet" href="ironscripture.css">
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#wind-turbine">Skip to the archive</a>
+
+<header class="bar" id="bar">
+    <a class="logo" href="#hero">IronHorn Scripture</a>
+    <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Sections">
+        <a href="#hero">Home</a>
+        <a href="#wind-turbine">Archive</a>
+        <a href="#dossiers">Dossiers</a>
+        <a href="#foundry">Foundry</a>
+        <a href="#scripture">Scripture</a>
+        <a href="#relics">Relics</a>
+        <a href="#factions">Factions</a>
+    </nav>
+    <!-- The toothed rack and the pinion that rolls along it as the page scrolls -->
+    <svg class="rack" aria-hidden="true">
+        <defs>
+            <pattern id="teeth" width="6.2832" height="7" patternUnits="userSpaceOnUse">
+                <path d="M0 0H6.2832V2H4.9L4.1 6.4H2.2L1.4 2H0Z"/>
+            </pattern>
+        </defs>
+        <rect width="100%" height="7" fill="url(#teeth)"/>
+    </svg>
+    <svg class="pinion" id="pinion" viewBox="-24 -24 48 48" aria-hidden="true"><circle class="seat" r="25"/><path data-gear="18,18" fill-rule="evenodd"/></svg>
+</header>
+
+<main>
+<!-- ============ HERO: BCF-09 SKY WARDEN ============ -->
+<section id="hero" class="hero" data-tone="parchment">
+    <h1><span class="codename">Codename BCF-09</span> Sky Warden</h1>
+    <p class="hero-text">Sky Warden was forged for the silence above battlefields, where clouds become cover and judgment falls without warning. Its frame is reinforced with layered crystal alloy, tuned to withstand prolonged atmospheric strain and sudden descent strikes.</p>
+    <svg class="warden draw" viewBox="0 0 1120 810" role="img" aria-label="Exploded drawing of the Sky Warden, its motive core drawn back from the hull, with the storm intake, crystal alloy plating and descent fin marked">
+        <image class="studies" href="assets/images/warden-studies.webp" x="0" y="190" width="150" height="364"/>
+        <line class="axis" x1="120" y1="640" x2="1110" y2="70"/>
+        <g id="warden-core"><image href="assets/images/warden-core.webp" x="570" y="6" width="499" height="372"/></g>
+        <g id="warden-hull"><image href="assets/images/warden-hull.webp" x="60" y="190" width="795" height="613"/></g>
+        <g class="callouts">
+            <path class="ink" pathLength="1" d="M497 397L420 172H330"/><circle cx="497" cy="397" r="5"/>
+            <text x="320" y="178" text-anchor="end" class="alloy">Layered crystal alloy</text>
+            <path class="ink" pathLength="1" d="M175 523L105 742"/><circle cx="175" cy="523" r="5"/>
+            <text x="30" y="775" class="intake">Storm intake</text>
+            <path class="ink" pathLength="1" d="M690 610L770 712H800"/><circle cx="690" cy="610" r="5"/>
+            <text x="810" y="718">Descent fin</text>
+            <path class="ink" pathLength="1" d="M985 245V420"/><circle cx="985" cy="245" r="5"/>
+            <text x="1060" y="455" text-anchor="end" class="motive">Motive core</text>
+        </g>
+    </svg>
+</section>
+
+<!-- ============ ARCHIVE: TITAN-X ============ -->
+<section id="wind-turbine" class="titan" data-tone="parchment">
+    <div class="titan-text">
+        <h2>Titan-X</h2>
+        <p>The Titan-X stands sentinel over the Iron Wastes, a colossal wind turbine whose blades slice the storm with calculated grace. Forged in obsidian steel and reinforced with layered alloys, it channels the breath of the sky into eternal motion. Only the sanctioned engineers understand the true power it commands.</p>
+    </div>
+    <img class="titan-art" src="assets/images/titan-x.webp" width="729" height="651" alt="Engraving of the Titan-X rotor head, its ring of blades cut away to show the drive behind" loading="lazy">
+    <figure class="elevation">
+        <svg class="draw" viewBox="0 0 400 490" role="img" aria-label="Elevation drawn to scale. The turbine is 420 metres tall with a blade diameter of 180 metres. An engineer beside it is almost too small to see.">
+            <g class="wind" id="wind">
+                <path d="M-20 62C70 40 110 84 200 66S330 40 430 70"/>
+                <path d="M-20 104C60 120 120 92 190 108S320 130 430 100"/>
+                <path d="M-20 150C80 132 130 170 210 150S340 140 430 158"/>
+                <path d="M-20 196C70 210 120 184 200 200S330 214 430 190"/>
+            </g>
+            <path class="mast" d="M222 128L214 446H246L238 128Z"/>
+            <path class="hatch" d="M232 140L228 446M236 140L236 446M239 180L241 446"/>
+            <path class="mast" d="M196 450L204 436H256L264 450Z"/>
+            <g transform="translate(230 120)"><g id="rotor">
+                <path class="blade" d="M-3 -6C-13 -30 -6 -62 0 -90C5 -62 7 -30 4 -6Z"/>
+                <path class="blade" transform="rotate(120)" d="M-3 -6C-13 -30 -6 -62 0 -90C5 -62 7 -30 4 -6Z"/>
+                <path class="blade" transform="rotate(240)" d="M-3 -6C-13 -30 -6 -62 0 -90C5 -62 7 -30 4 -6Z"/>
+                <circle class="hub" r="9"/><circle r="3"/>
+            </g><circle class="sweep" r="90"/></g>
+            <path class="ground" d="M0 450H400"/>
+            <path class="hatch" d="M10 450l-8 10M40 450l-8 10M70 450l-8 10M100 450l-8 10M130 450l-8 10M160 450l-8 10M190 450l-8 10M220 450l-8 10M250 450l-8 10M280 450l-8 10M310 450l-8 10M340 450l-8 10M370 450l-8 10M400 450l-8 10"/>
+            <g class="dim">
+                <path class="ink" pathLength="1" d="M62 450V30M54 30H200M54 450H70"/>
+                <path class="ink" pathLength="1" d="M140 14H320M140 8V20M320 8V20"/>
+                <text x="52" y="246" text-anchor="end">420 m</text>
+                <text x="230" y="6" text-anchor="middle">180 m</text>
+                <path class="ink" pathLength="1" d="M322 446V406"/>
+                <text x="322" y="380" text-anchor="middle">An engineer,</text>
+                <text x="322" y="398" text-anchor="middle">to scale</text>
+            </g>
+            <rect class="engineer" x="321.6" y="448.2" width=".8" height="1.8"/>
+        </svg>
+        <label class="wind-control" for="wind-speed">Wind over the Wastes
+            <input id="wind-speed" type="range" min="0" max="100" value="35">
+        </label>
+    </figure>
+</section>
+
+<!-- ============ DOSSIERS ============ -->
+<section id="dossiers" class="dossiers" data-tone="soot">
+    <h2>Dossiers</h2>
+    <article class="dossier">
+        <h3>BCF-09 “Sky Warden”</h3>
+        <p>Forged for the silence above battlefields, reinforced with layered crystal alloy, and tuned for sudden strikes.</p>
+        <svg class="draw" viewBox="0 0 400 290" role="img" aria-label="Flight profile: Sky Warden holds level above the cloud, then drops through it onto the target">
+            <g class="cloud">
+                <path d="M4 128c10-22 34-24 44-8c10-24 44-26 54-4c12-18 40-16 48 4c14-20 44-18 52 2c12-22 42-22 52 0c12-18 40-18 50 2c14-18 40-16 46 4c14-12 36-8 46 6"/>
+                <path d="M20 142H90M108 142H214M232 142H262M322 142H384M48 152H150M172 152H250M330 152H372"/>
+            </g>
+            <path class="flight" id="flight" d="M6 58H196C262 58 282 92 296 150L318 244"/>
+            <path class="ground" d="M0 250H400"/>
+            <path class="hatch" d="M20 250l-7 9M60 250l-7 9M100 250l-7 9M140 250l-7 9M180 250l-7 9M220 250l-7 9M260 250l-7 9M300 250l-7 9M340 250l-7 9M380 250l-7 9"/>
+            <path class="target" d="M306 246l12-10l12 10M318 236v10"/>
+            <path class="flyer" id="flyer" d="M12 0L-9 -6L-5 0L-9 6Z" transform="translate(120 58)"/>
+            <text x="6" y="40">Silence above</text>
+            <text x="6" y="180">Clouds as cover</text>
+            <text x="6" y="282">Judgment, without warning</text>
+        </svg>
+        <dl><div><dt>Status</dt><dd>Active</dd></div><div><dt>Type</dt><dd>Aerial mech</dd></div><div><dt>Origin</dt><dd>Iron Horns</dd></div></dl>
+    </article>
+    <img class="gear-train" src="assets/images/gear-train.webp" width="623" height="1100" alt="Ink study of the interlocking gear train shared by Iron Horns machines" loading="lazy">
+    <article class="dossier">
+        <h3>Titan-X</h3>
+        <p>Monolithic wind turbine harnessing the breath of the sky. Obsidian steel frame, blades whisper like iron gods.</p>
+        <svg class="draw" viewBox="0 0 400 290" role="img" aria-label="Drive diagram: storm wind turns a large wheel, which drives a pinion and a second wheel, sending power down a conduit">
+            <g class="wind small" id="wind-feed"><path d="M-10 92C20 82 40 102 66 92"/><path d="M-10 122C20 112 36 132 58 122"/><path d="M-10 152C20 142 40 162 66 152"/></g>
+            <g class="drive">
+                <g transform="translate(130 122)"><path data-gear="66,33" id="g1" fill-rule="evenodd"/></g>
+                <g transform="translate(217.68 101.76)"><path data-gear="24,12" id="g2" fill-rule="evenodd"/></g>
+                <g transform="translate(278.2 134)"><path data-gear="44,22" id="g3" fill-rule="evenodd"/></g>
+            </g>
+            <path class="conduit" d="M278 134V226H396"/><path class="current" id="current" d="M278 134V226H396"/>
+            <text x="6" y="34">The breath of the sky</text>
+            <text x="6" y="238">Eternal motion</text>
+            <text x="396" y="256" text-anchor="end">Power, to the Wastes</text>
+        </svg>
+        <dl><div><dt>Status</dt><dd>Operational</dd></div><div><dt>Type</dt><dd>Energy conduit</dd></div><div><dt>Origin</dt><dd>Iron Horns</dd></div></dl>
+    </article>
+</section>
+
+<!-- ============ FOUNDRY ============ -->
+<section id="foundry" class="foundry" data-tone="soot">
+    <div class="bench">
+        <h2>The Foundry</h2>
+        <ol class="line" id="line">
+            <li>
+                <img src="assets/images/pyre.webp" width="1191" height="1200" alt="PYRE-Ω, a dense block of brass gears and shafts" loading="lazy">
+                <div>
+                    <h3>PYRE-Ω Forge Engine</h3>
+                    <p>A stationary inferno machine designed to liquefy crystal alloys without destabilizing memory lattices.</p>
+                    <p class="process">Thermal binding</p>
+                </div>
+            </li>
+            <li>
+                <img src="assets/images/anvilcore.webp" width="1073" height="1019" alt="ANVILCORE, a jointed assembly arm on a heavy round base" loading="lazy">
+                <div>
+                    <h3>ANVILCORE Assembly Walker</h3>
+                    <p>A multi-limbed construct responsible for large-scale mechanical integration inside sealed foundry halls.</p>
+                    <p class="process">Mechanical integration</p>
+                </div>
+            </li>
+            <li>
+                <img src="assets/images/helion.webp" width="728" height="662" alt="HELION, a cutaway radial engine drawn in pale line" loading="lazy">
+                <div>
+                    <h3>HELION Ignition Spire</h3>
+                    <p>Vertical ignition tower used to awaken dormant cores under extreme containment protocols.</p>
+                    <p class="process">Core awakening</p>
+                </div>
+            </li>
+        </ol>
+        <!-- One core, followed through all three machines: melted, assembled, lit -->
+        <svg class="lattice" id="lattice" viewBox="-300 -130 600 260" role="img" aria-label="A crystal lattice: loose molten cells lock together, then the centre ignites"></svg>
+    </div>
+</section>
+
+<!-- ============ SCRIPTURE: SERAPHIM-01 ============ -->
+<section id="scripture" class="scripture" data-tone="parchment">
+    <div class="scripture-text">
+        <h2>Scripture</h2>
+        <h3>SERAPHIM-01</h3>
+        <p>Before the Iron Horns formalized doctrine, there were machines that arrived without instruction. SERAPHIM-01 was one of them.</p>
+        <p>Built around dual motive cores and a non-linear balance system, the Witness does not correct instability. It embraces it. Engineers who attempted modification reported recursive failure.</p>
+        <p>The doctrine records only one command.</p>
+    </div>
+    <figure class="witness">
+        <button id="witness" aria-label="Push the Witness">
+            <svg viewBox="-330 -640 660 720" aria-hidden="true">
+                <g id="protractor" class="protractor"></g>
+                <path class="plumb" d="M0 0V-600"/>
+                <g id="lean">
+                    <path class="needle" d="M0 -40V-622"/>
+                    <image href="assets/images/seraphim.webp" x="-251.5" y="-552" width="367" height="604"/>
+                </g>
+                <path class="ground" d="M-330 2H330"/>
+            </svg>
+        </button>
+        <figcaption>Push it. It leans <output id="degrees">0.0°</output> and does not fall.</figcaption>
+    </figure>
+    <p class="command">Observe. Do not interfere.</p>
+</section>
+
+<!-- ============ RELICS ============ -->
+<section id="relics" class="relics" data-tone="soot">
+    <h2>Relics</h2>
+    <article class="relic core">
+        <div class="cell">
+            <svg viewBox="-200 -300 400 600" aria-hidden="true">
+                <g class="turn slow"><circle r="190" pathLength="100" stroke-dasharray="21 4"/></g>
+                <g class="turn back"><circle r="168" pathLength="100" stroke-dasharray="1 1.5"/></g>
+                <path class="feedback" pathLength="1" d="M0 -60C150 -190 200 60 90 120S-150 180 -160 20S-60 -190 60 -120S110 90 0 90S-90 -40 0 -60"/>
+                <path class="fracture" d="M126 -142l16 -4l-3 -17l19 1l1 -20M-150 118l-15 1l0 16l-18 -2"/>
+            </svg>
+            <img src="assets/images/obsidian-core.webp" width="458" height="1100" alt="Obsidian Core, a ring of pistons tapering to a long spike" loading="lazy">
+        </div>
+        <h3>Obsidian Core Mk-I</h3>
+        <p>First-generation power heart abandoned after recursive energy feedback fractured its containment shell.</p>
+        <p class="status">Sealed</p>
+    </article>
+    <article class="relic halo">
+        <div class="cell">
+            <div class="gimbal" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="assets/images/black-halo.webp" width="502" height="958" alt="Black Halo Gyroframe, a sighting instrument on a round gimballed base" loading="lazy">
+        </div>
+        <h3>Black Halo Gyroframe</h3>
+        <p>Orientation system that refused linear space alignment during combat trials.</p>
+        <p class="status">Quarantined</p>
+    </article>
+    <article class="relic limb">
+        <div class="cell">
+            <svg class="draw" viewBox="-200 -300 400 600" aria-hidden="true">
+                <path class="fall ink" pathLength="1" d="M190 -295C120 -250 40 -170 0 -40"/>
+                <g class="debris" id="debris"></g>
+            </svg>
+            <img src="assets/images/skyfall.webp" width="625" height="1100" alt="Skyfall Limb Array, a mechanical owl gripping a severed strut" loading="lazy">
+        </div>
+        <h3>Skyfall Limb Array</h3>
+        <p>Recovered from an aerial unit that disintegrated on descent. The limbs remained intact.</p>
+        <p class="status">Inert</p>
+    </article>
+</section>
+
+<!-- ============ FACTIONS: one cut through the Wastes, sky to ash ============ -->
+<section id="factions" class="factions" data-tone="parchment">
+    <article class="stratum sky">
+        <h2>Factions</h2>
+        <svg class="contours" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 150C240 110 420 190 700 150S1180 100 1440 160M0 176C240 140 430 214 700 176S1180 130 1440 184M0 520C300 470 520 570 820 520S1240 480 1440 540M0 548C300 502 520 596 820 548S1240 512 1440 566M0 576C300 534 520 622 820 576S1240 544 1440 592M0 700C300 660 600 740 900 700S1300 680 1440 710"/>
+        </svg>
+        <img src="assets/images/stratos-lancer.webp" width="327" height="575" alt="Stratos Lancer, a tall armoured walker with thruster tanks on its back" loading="lazy">
+        <div>
+            <h3>The Skybound</h3>
+            <p class="machine">Stratos Lancer</p>
+            <p>High-altitude interceptor.</p>
+        </div>
+    </article>
+    <article class="stratum earth">
+        <img src="assets/images/iron-horns.webp" width="736" height="736" alt="Engraved profile of an Iron Horns officer, the skull replaced by machinery" loading="lazy">
+        <div>
+            <h3>The Iron Horns</h3>
+            <p class="machine">Citadel Breaker</p>
+            <p>Siege-class ground dominator.</p>
+        </div>
+    </article>
+    <article class="stratum ash" data-tone="soot">
+        <svg class="crust" id="crust" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div>
+            <h3>The Ash Union</h3>
+            <p class="machine">Gravewalker Rig</p>
+            <p>Salvage-class survival unit.</p>
+        </div>
+        <img src="assets/images/gravewalker.webp" width="1200" height="1121" alt="Gravewalker Rig, a four-legged machine bolted together from salvaged engines, arms and instruments" loading="lazy">
+    </article>
+</section>
+</main>
+
+<footer>
+    <p class="logo">IronHorn Scripture</p>
+    <p>HELION plate after a cutaway by J. H. Clark for The Aeroplane.</p>
+    <a href="#hero">Return to the Sky Warden</a>
+</footer>
+<script src="ironscripture.js"></script>
+</body>
+</html>
