@@ -23,7 +23,11 @@
 }
 
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; }
+/* The pinion on the rack shows how far down the page is, so the scroll bar stays hidden */
+html { scroll-behavior: smooth; scrollbar-width: none; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+::-webkit-scrollbar { display: none; }
+/* Touch screens scroll but never pinch or double-tap zoom. iPhones ignore the viewport tag for this */
+@media (max-width: 899px), (pointer: coarse) { html { touch-action: pan-x pan-y; } }
 body { margin: 0; background: var(--parchment); color: var(--ink); font: 500 clamp(1.2rem, 1.05rem + .45vw, 1.45rem)/1.5 var(--body); overflow-x: clip; font-variant-numeric: lining-nums; }
 h1, h2, h3, p, dl, dd, ol, figure { margin: 0; padding: 0; }
 h1, h2, h3 { font-family: var(--display); text-wrap: balance; }
@@ -227,7 +231,7 @@ footer a { text-underline-offset: .25em; padding-block: .6rem; }
 
 /* ---------- Narrow screens ---------- */
 @media (max-width: 899px) {
-    .bar nav { position: fixed; inset: var(--bar) 0 0; flex-direction: column; justify-content: center; gap: 0; padding: 0 var(--gutter); background: var(--soot); color: var(--bone); visibility: hidden; opacity: 0; transition: opacity .3s, visibility .3s; }
+    .bar nav { position: fixed; inset: var(--bar) 0 0; flex-direction: column; justify-content: safe center; overflow-y: auto; overscroll-behavior: contain; gap: 0; padding: 0 var(--gutter); background: var(--soot); color: var(--bone); visibility: hidden; opacity: 0; transition: opacity .3s, visibility .3s; }
     .bar nav a { font-size: clamp(1.6rem, 8vw, 2.4rem); padding: .9rem 0; }
     .menu-button { display: block; }
     .menu-open nav { visibility: visible; opacity: 1; }
